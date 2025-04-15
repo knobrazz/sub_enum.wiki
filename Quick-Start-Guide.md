@@ -1,4 +1,4 @@
-# 🚀 Quick Start Guide - WebHunter Elite Pro
+# 🚀 Quick Start Guide - Subdomain Hunter
 
 ## Table of Contents
 - [Basic Usage](#basic-usage)
