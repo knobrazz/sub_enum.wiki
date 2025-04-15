@@ -11,7 +11,7 @@
 ### Single Domain Scan
 ```powershell
 # Basic scan
-python sub_enum.py -d example.com
+python3 sub_enum.py -d example.com
 
 # Save results to custom file
-python sub_enum.py -d example.com -o results.txt
+python3 sub_enum.py -d example.com -o results.txt
