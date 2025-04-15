@@ -1,6 +1,6 @@
-# WebHunter Elite Pro Wiki
+# Subdomain Hunter Wiki
 
-Welcome to the official documentation of WebHunter Elite Pro. This wiki provides comprehensive information about installation, usage, and best practices.
+Welcome to the official documentation of Subdomain Hunter. This wiki provides comprehensive information about installation, usage, and best practices.
 
 ## 📚 Table of Contents
 1. [Installation Guide](Installation-Guide)
